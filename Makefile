@@ -28,7 +28,7 @@ HAVE_COL  := $(strip $(COLFILES))
 all: $(APP)
 
 $(APP): $(SRC) $(PRESETS_H) $(PALETTES_H)
-	$(CC) $(CFLAGS) -DBAKE_PRESETS -DBAKE_PALETTES -o $@ $(SRC) $(LDFLAGS)
+	$(CC) $(CFLAGS) -DBAKE_PRESETS -DBAKE_PALETTES -o $@ $(SRC) $(LDFLAGS) -lm
 
 # --------- baked presets ----------
 ifeq ($(HAVE_CFG),)
@@ -122,7 +122,7 @@ run: $(APP)
 	./$(APP)
 
 nobake:
-	$(CC) $(CFLAGS) -o $(APP) $(SRC) $(LDFLAGS)
+	$(CC) $(CFLAGS) -o $(APP) $(SRC) $(LDFLAGS) -lm
 
 install: $(APP)
 	install -Dm755 $(APP) "$(DESTDIR)$(BINDIR)/$(APP)"
