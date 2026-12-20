@@ -12,7 +12,7 @@
       packages = forAllSystems (pkgs: rec {
         asciiviz = pkgs.stdenv.mkDerivation {
           pname = "asciiviz";
-          version = "3-unstable-${self.shortRev or self.dirtyShortRev or "dirty"}";
+          version = "3.0.0-unstable-${self.shortRev or self.dirtyShortRev or "dirty"}";
           src = ./.;
           nativeBuildInputs = [ pkgs.gcc ];
           buildPhase = ''
