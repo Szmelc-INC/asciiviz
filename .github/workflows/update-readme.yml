@@ -1,5 +1,6 @@
 name: Update README
 
+# gh-nightly-ci: off
 on:
   workflow_dispatch:
 
