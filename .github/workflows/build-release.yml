@@ -1,5 +1,6 @@
 name: Build and Release
 
+# gh-nightly-ci: off
 on:
   workflow_dispatch:
     inputs:
